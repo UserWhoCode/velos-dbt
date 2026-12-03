@@ -1,0 +1,9 @@
+version: 2
+
+models:
+  - name: stations_remplissage
+    columns:
+      - name: station_id
+        data_tests:
+          - unique
+          - not_null
