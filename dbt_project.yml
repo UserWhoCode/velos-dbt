@@ -1,0 +1,5 @@
+name: velos
+version: "1.0.0"
+profile: velos
+model-paths: ["models"]
+seed-paths: ["seeds"]

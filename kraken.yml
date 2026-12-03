@@ -1,0 +1,2 @@
+schedule: "30 6 * * *"
+retries: 1
